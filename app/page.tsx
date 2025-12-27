@@ -34,6 +34,19 @@ export default function Home() {
                   Powered by Appwrite
                 </span>
               </div>
+              {/* Profile Image */}
+              <div className="mb-6 animate-fade-in-up animate-delay-150">
+                <div className="relative w-32 h-32 md:w-40 md:h-40 mx-auto">
+                  <img
+                    src="/my%20picture.jpg"
+                    alt="Emmanuella Ubokabasi Etop-Essien"
+                    className="w-full h-full rounded-full object-cover object-center border-4 border-appwrite/30 shadow-lg shadow-appwrite/20 brightness-110 contrast-110"
+                    style={{
+                      objectPosition: "center top",
+                    }}
+                  />
+                </div>
+              </div>
               <h1 className="text-4xl md:text-5xl font-bold text-white mb-4 tracking-tight animate-fade-in-up animate-delay-200">
                 Emmanuella Ubokabasi Etop-Essien
               </h1>
@@ -72,16 +85,15 @@ export default function Home() {
             </h2>
             <div className="bg-gray-800/50 rounded-xl shadow-sm p-8 border border-gray-700/50 hover:border-appwrite/50 hover:shadow-xl hover:shadow-appwrite/10 transition-all duration-500 animate-slide-in-from-left animate-delay-300">
               <p className="text-gray-300 leading-relaxed text-lg">
-                Appwrite&apos;s open-source, developer-first philosophy
-                resonates deeply with how I approach technology. I&apos;m drawn
-                to tools that reduce friction for developers and enable them to
-                focus on what matters most—building great products. Appwrite
-                aligns perfectly with my habit of learning deeply, building
-                demos, and teaching publicly. I want to contribute not just as a
-                user, but as a community-focused advocate who helps developers
-                discover the power of open-source backend solutions. The
-                opportunity to bridge the gap between complex infrastructure and
-                developer experience is exactly where I thrive.
+                I&apos;m drawn to tools that reduce friction for developers and
+                enable them to focus on what matters most—building great
+                products. Appwrite provides that! Appwrite aligns perfectly with
+                my habit of learning deeply, building demos, and teaching
+                publicly. I want to contribute not just as a user, but as a
+                community-focused advocate who helps developers discover the
+                power of appwrite&apos;s solutions. The opportunity to bridge
+                the gap between complex infrastructure and developer experience
+                is exactly where I thrive.
               </p>
             </div>
           </section>
@@ -98,8 +110,8 @@ export default function Home() {
                     ✓
                   </span>
                   <span className="text-lg">
-                    I&apos;m eager, willing, and fast to learn—I follow a learn
-                    → build → teach cycle that ensures deep understanding
+                    I&apos;m eager and willing to learn.I enjoying learning, I
+                    build/explore and I teach.
                   </span>
                 </li>
                 <li className="flex items-start animate-fade-in-up animate-delay-600">
@@ -214,11 +226,7 @@ export default function Home() {
               <p className="text-gray-300 leading-relaxed text-lg">
                 When I&apos;m not coding or creating content, you&apos;ll find
                 me drumming to my favorite tracks, playing competitive
-                badminton, or diving into non-fiction books. I believe that
-                diverse interests fuel creativity and help me approach technical
-                challenges from unique angles. Whether it&apos;s the rhythm of
-                code or the rhythm of music, I find patterns and connections
-                everywhere.
+                badminton, or diving into non-fiction books.
               </p>
             </div>
           </section>
