@@ -4,6 +4,10 @@ const nextConfig = {
   images: {
     unoptimized: true,
   },
+  // Compress output
+  compress: true,
+  // Optimize production builds
+  swcMinify: true,
 }
 
 module.exports = nextConfig

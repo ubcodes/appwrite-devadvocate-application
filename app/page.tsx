@@ -38,7 +38,7 @@ export default function Home() {
               <div className="mb-6 animate-fade-in-up animate-delay-150">
                 <div className="relative w-32 h-32 md:w-40 md:h-40 mx-auto">
                   <img
-                    src="/my%20picture.jpg"
+                    src="/my-picture.jpg"
                     alt="Emmanuella Ubokabasi Etop-Essien"
                     className="w-full h-full rounded-full object-cover object-center border-4 border-appwrite/30 shadow-lg shadow-appwrite/20 brightness-110 contrast-110"
                     style={{
